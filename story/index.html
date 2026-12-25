@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where the Rivers Reach the Sea: Mozambique Floods</title>
+<meta name="description" content="Draft. A story told with maps, chapter by chapter, on where Mozambique's rivers and the sea flood, who lives and farms on that land, and how a hotter climate may change it, from published global flood maps and CRC Open, read through Climate Risk Commons.">
+<!-- social cards: preview.png is the cover as it opens, 1200×630, taken from the page in headless Chrome
+     (design/mozambique-story/README.md, "The link preview"). No figure is typed in these tags. -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mozambique Floods">
+<meta property="og:title" content="Where the Rivers Reach the Sea">
+<meta property="og:description" content="Draft. A story told with maps, chapter by chapter, on where Mozambique's rivers flood and who lives and farms on that land, from the JRC global river flood maps, checked against Climate Risk Commons.">
+<meta property="og:url" content="https://shlyakh.github.io/mozambique-floods/story/">
+<meta property="og:image" content="https://shlyakh.github.io/mozambique-floods/story/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The cover of the story: its title beside a map of Mozambique with modelled river flood depth in blue along its rivers and coast.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Where the Rivers Reach the Sea">
+<meta name="twitter:description" content="A story told with maps: where Mozambique's rivers flood, and who lives and farms on that land.">
+<meta name="twitter:image" content="https://shlyakh.github.io/mozambique-floods/story/preview.png">
+<meta name="theme-color" content="#0b4f7d">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin>
+<link rel="stylesheet" href="../shared/tokens.css">
+<link rel="stylesheet" href="../design.css">
+<link rel="stylesheet" href="story.css">
+<link rel="stylesheet" href="../shared/site-header.css">
+</head>
+<body>
+<!-- Mozambique river flood, the story. Design: Sandy Tayts (https://sandy.tayts.com), brought in on
+     21 Dec 2026; the design system is in design/mozambique-story/, and a change is made there first.
+     The cover lies over the map until the reader starts. Then the map fills the screen; the chapters are tabs along the
+     top (a small slideshow where they do not fit); one step of a chapter at a time lies on the map in a panel, with
+     Back and Next under it; the map's key lies on the map at the upper right. The reader can zoom and drag the map;
+     "Reset the map" returns to the step's view.
+     Reads ../data/meta.json and ../data/layers.json (python -m flood_lab.page_mozambique) and ../coastal/coastal.json;
+     no number is typed here: every figure is filled from those files. The words are in story-text.html, filled by
+     story-text.js. Outside context only from sources.json entries checked "S", each sentence in a span with data-src
+     (its ledger ids). -->
+<header class="top" data-project="mozambique">
+  <div class="top-right">
+    <div class="themes" role="group" aria-label="Map style">
+      <a class="theme" data-theme="classic" href="?theme=classic">Classic<span class="wide"> map</span></a>
+      <a class="theme" data-theme="crazy" href="?theme=crazy">Crazy<span class="wide"> map</span></a>
+    </div>
+    <span class="draft-badge">Draft</span>
+  </div>
+</header>
+<script src="../shared/site-header.js"></script>
+
+<!-- the cover: the title over the story's own map, which shows the country maps of the story in turn -->
+<section class="cover-screen" id="cover-screen" aria-labelledby="hero-title">
+  <div class="cover-text" id="hero-text">
+    <noscript><p>This story needs JavaScript.</p></noscript>
+    <button type="button" class="start" id="start">See the maps</button>
+  </div>
+</section>
+
+<main class="viewer" id="viewer" aria-label="The story, told over a map">
+  <nav class="chapters" id="chapters" aria-label="Chapters">
+    <button type="button" class="home" id="home" aria-label="Back to the cover" title="Back to the cover"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 4.5l8 7M6.5 9.5v10h11v-10"/></svg></button>
+    <div class="slides">
+      <button type="button" class="flip back" id="chapter-prev" aria-label="Previous chapter"></button>
+      <div class="now" id="menu"><span class="line"><span id="menu-count"></span><span id="menu-name"></span></span><span class="marks" id="menu-marks" role="group" aria-label="Chapters"></span></div>
+      <button type="button" class="flip" id="chapter-next" aria-label="Next chapter"></button>
+    </div>
+    <div class="tabs" id="tabs"></div>
+  </nav>
+  <div class="stage">
+    <div id="map" role="group" aria-label="Map of Mozambique; it changes with the story"></div>
+    <div class="legend" id="legend" aria-live="off"><div class="key-head" id="stage-chip"></div></div>
+    <p class="stage-msg" id="stage-msg" role="status"></p>
+    <div class="turns" role="group" aria-label="Maps">
+      <button type="button" class="turn" id="turn-prev" aria-label="Previous map" title="Previous map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6 8.5 12l6 6"/></svg></button>
+      <button type="button" class="turn" id="turn-next" aria-label="Next map" title="Next map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></button>
+    </div>
+    <button type="button" class="reset" id="reset" aria-label="Reset the map" title="Reset the map" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><circle cx="12" cy="12" r="2"/></svg></button>
+  </div>
+  <aside class="panel" id="panel" aria-label="The story">
+    <button type="button" class="handle" id="handle" aria-expanded="false" aria-controls="steps" aria-label="Pull the words up over the map"><i></i></button>
+    <div class="steps" id="steps" tabindex="-1"></div>
+    <div class="pager">
+      <button type="button" id="prev">Back</button>
+      <span id="count"></span>
+      <button type="button" id="next" class="primary">Next</button>
+    </div>
+  </aside>
+</main>
+
+<script src="../design.js"></script>
+<script src="story-text.js"></script>
+<script src="story.js"></script>
+</body>
+</html>

@@ -1,0 +1,1043 @@
+{
+ "built_at": "2026-12-22T14:37:35Z",
+ "record": {
+  "id": "m1",
+  "file": "site/flood/tests/records/m1.json"
+ },
+ "versions": {
+  "jrc_maps": "2.1.2",
+  "glofas": "4.0",
+  "crc-sdk (M1)": "1.3.0",
+  "crc-framework (M1)": "1.3.0"
+ },
+ "disclaimer": "Independent screening study using public data. Not an official flood hazard map and not endorsed by any Mozambican authority.",
+ "limitations": [
+  "The published maps assume no flood protection: dikes and levees are not in them.",
+  "They cover rivers draining 500 km² or more; flooding from smaller streams and from rain falling on the spot is not shown.",
+  "The JRC maps are built on the GloFAS v4.0 river-flow reanalysis; later stages of this study use v5.0, so their flows will differ from those behind this map.",
+  "The JRC's README gives the licence as the Open Database License 1.0; its copyright statement gives CC BY 4.0. The two differ; both ask for credit.",
+  "Country images show the deepest of about 120 pixels in each 1 km cell, so they overstate the wet area at that scale; the Chókwè and Guijá view shows every 90 m pixel."
+ ],
+ "how_computed": "https://github.com/shlyakh/crc-lab/blob/main/docs/flood/reports/MZ1-jrc-hazard.md",
+ "generator": "https://github.com/shlyakh/crc-lab/blob/main/src/flood_lab/page_mozambique.py",
+ "from_record": [
+  {
+   "name": "wet_pixels_in_country_rp10",
+   "path": "numbers.reader_country.with_depth.10",
+   "value": 6850491
+  },
+  {
+   "name": "wet_pixels_in_country_rp20",
+   "path": "numbers.reader_country.with_depth.20",
+   "value": 7195093
+  },
+  {
+   "name": "wet_pixels_in_country_rp50",
+   "path": "numbers.reader_country.with_depth.50",
+   "value": 7542206
+  },
+  {
+   "name": "wet_pixels_in_country_rp75",
+   "path": "numbers.reader_country.with_depth.75",
+   "value": 7671619
+  },
+  {
+   "name": "wet_pixels_in_country_rp100",
+   "path": "numbers.reader_country.with_depth.100",
+   "value": 7756204
+  },
+  {
+   "name": "wet_pixels_in_country_rp200",
+   "path": "numbers.reader_country.with_depth.200",
+   "value": 7940557
+  },
+  {
+   "name": "wet_pixels_in_country_rp500",
+   "path": "numbers.reader_country.with_depth.500",
+   "value": 8158305
+  },
+  {
+   "name": "wet_pixels_in_country_any",
+   "path": "numbers.reader_country.wet",
+   "value": 8158306
+  },
+  {
+   "name": "provinces",
+   "path": "numbers.boundary.adm1_count",
+   "value": 11
+  },
+  {
+   "name": "jrc_release",
+   "path": "numbers.versions.readme_dataset_version",
+   "value": "2.1.2"
+  },
+  {
+   "name": "glofas_version",
+   "path": "numbers.versions.glofas_version_from_r03",
+   "value": "4.0"
+  },
+  {
+   "name": "readme_licence",
+   "path": "numbers.versions.readme_licence_a02",
+   "value": "Open Data Commons Open Database License v1.0"
+  },
+  {
+   "name": "record_created_at",
+   "path": "created_at",
+   "value": "2026-12-22T10:14:51Z"
+  },
+  {
+   "name": "record_passed",
+   "path": "passed",
+   "value": true
+  }
+ ],
+ "computed": {
+  "periods": {
+   "10": {
+    "wet_pixels": 6850491,
+    "wet_cells_1km": 116619,
+    "area_km2": 55724,
+    "area_in_permanent_water_km2": 25177,
+    "land_km2": 30547,
+    "reference_ratio": 0.9,
+    "chokwe_wet_pixels": 300280,
+    "chokwe_land_km2": 2020
+   },
+   "20": {
+    "wet_pixels": 7195093,
+    "wet_cells_1km": 118665,
+    "area_km2": 58508,
+    "area_in_permanent_water_km2": 25177,
+    "land_km2": 33331,
+    "reference_ratio": 1.0,
+    "chokwe_wet_pixels": 332106,
+    "chokwe_land_km2": 2268
+   },
+   "50": {
+    "wet_pixels": 7542206,
+    "wet_cells_1km": 120961,
+    "area_km2": 61313,
+    "area_in_permanent_water_km2": 25177,
+    "land_km2": 36136,
+    "reference_ratio": 1.1,
+    "chokwe_wet_pixels": 362921,
+    "chokwe_land_km2": 2509
+   },
+   "75": {
+    "wet_pixels": 7671619,
+    "wet_cells_1km": 121806,
+    "area_km2": 62359,
+    "area_in_permanent_water_km2": 25177,
+    "land_km2": 37182,
+    "reference_ratio": 1.1,
+    "chokwe_wet_pixels": 374255,
+    "chokwe_land_km2": 2597
+   },
+   "100": {
+    "wet_pixels": 7756204,
+    "wet_cells_1km": 122394,
+    "area_km2": 63043,
+    "area_in_permanent_water_km2": 25177,
+    "land_km2": 37866,
+    "reference_ratio": 1.1,
+    "chokwe_wet_pixels": 381247,
+    "chokwe_land_km2": 2652
+   },
+   "200": {
+    "wet_pixels": 7940557,
+    "wet_cells_1km": 123605,
+    "area_km2": 64535,
+    "area_in_permanent_water_km2": 25177,
+    "land_km2": 39358,
+    "reference_ratio": 1.2,
+    "chokwe_wet_pixels": 394709,
+    "chokwe_land_km2": 2757
+   },
+   "500": {
+    "wet_pixels": 8158305,
+    "wet_cells_1km": 125201,
+    "area_km2": 66298,
+    "area_in_permanent_water_km2": 25177,
+    "land_km2": 41121,
+    "reference_ratio": 1.2,
+    "chokwe_wet_pixels": 408784,
+    "chokwe_land_km2": 2867
+   }
+  },
+  "permanent_water_km2": 25192,
+  "how": {
+   "wet_pixels": "pixels with a depth whose centre is inside ADM0; equals the M1 record (checked at build)",
+   "wet_cells_1km": "cells of 11 x 11 pixels with at least one such pixel",
+   "area_km2": "sum of those pixels' areas on a sphere of radius 6371.0088 km",
+   "area_in_permanent_water_km2": "the part of area_km2 in the publisher's permanent-water mask",
+   "land_km2": "area_km2 less area_in_permanent_water_km2",
+   "reference_ratio": "land_km2 over reference_area.km2, one decimal",
+   "chokwe_wet_pixels": "wet pixels in the Chókwè box whose centre is inside ADM0",
+   "chokwe_land_km2": "the areas of those pixels outside the permanent-water mask"
+  }
+ },
+ "reference_area": {
+  "name": "the Netherlands' dry land",
+  "km2": 33626,
+  "source_title": "CBS, Statistics Netherlands: Regionale kerncijfers Nederland, land, 2026",
+  "source_url": "https://opendata.cbs.nl/statline/#/CBS/nl/dataset/70072ned/table",
+  "read_on": "2026-12-16",
+  "facts": "src/flood_lab/facts/cbs-netherlands-area.toml",
+  "ratio_100": 1.1
+ },
+ "crc": {
+  "call": "plan = JRC(product=JRC.Product.GLOFAS).select(\n    area=Bounds(west=west, south=south, east=east, north=north)\n)\nresult = plan.read()",
+  "file": "src/flood_lab/sources/jrc_mozambique.py",
+  "function": "read_piece",
+  "lines": [
+   111,
+   114
+  ],
+  "sdk_version": "1.3.0",
+  "matched_pixels": 110392,
+  "matched_path": "tables.test_box.rows_crc_sdk",
+  "box": [
+   32.85,
+   -24.7,
+   33.15,
+   -24.35
+  ],
+  "compared_with": "the lab's independent reader of the publisher's files",
+  "checked_on": "2026-12-22"
+ },
+ "exposure": {
+  "status": "done",
+  "stage": "M2",
+  "record": {
+   "id": "m2",
+   "file": "site/flood/tests/records/m2.json"
+  },
+  "report": "https://github.com/shlyakh/crc-lab/blob/main/docs/flood/reports/MZ2-exposure.md",
+  "created_at": "2026-12-15T23:26:03Z",
+  "variant": "spurious_masked",
+  "spurious_depth_mask": "applied: pixels in the publisher's spurious-depth mask are left out (the M2 record gives counts with and without it)",
+  "permanent_water": "excluded",
+  "buildings_incomplete_in": [
+   "Cabo Delgado"
+  ],
+  "caveats": [
+   "Counts are per map pixel of about 90 m: everything in a pixel counts as in water when the map gives it a depth. Permanent lakes and rivers are left out.",
+   "Buildings in Cabo Delgado are undercounted: the building footprints used (Google Open Buildings v3) are largely missing there.",
+   "Cropland is all cropland, rice not separated: no open map of rice fields was found."
+  ],
+  "items": [
+   {
+    "id": "people",
+    "label": "People",
+    "values": {
+     "10": 913337,
+     "20": 1085811,
+     "50": 1346731,
+     "75": 1458423,
+     "100": 1529361,
+     "200": 1674757,
+     "500": 1826250
+    },
+    "path": "tables.national_by_period.<rp>.spurious_masked.people"
+   },
+   {
+    "id": "buildings",
+    "label": "Buildings",
+    "values": {
+     "10": 350545,
+     "20": 420358,
+     "50": 531814,
+     "75": 577625,
+     "100": 607298,
+     "200": 670679,
+     "500": 732101
+    },
+    "path": "tables.national_by_period.<rp>.spurious_masked.buildings"
+   },
+   {
+    "id": "cropland",
+    "label": "Cropland (ha)",
+    "values": {
+     "10": 404894,
+     "20": 432185,
+     "50": 456247,
+     "75": 464483,
+     "100": 469923,
+     "200": 481354,
+     "500": 494379
+    },
+    "path": "tables.national_by_period.<rp>.spurious_masked.cropland_ha"
+   },
+   {
+    "id": "infrastructure",
+    "label": "Infrastructure",
+    "status": "not computed",
+    "note": "Not computed in stage M2: the infrastructure cross-check was cut."
+   }
+  ]
+ },
+ "chokwe_events": [
+  2000,
+  2013,
+  2026
+ ],
+ "story_hero": "story_hero_country_rp100.png",
+ "story_hero_files": {
+  "10": "story_hero_country_rp10.png",
+  "20": "story_hero_country_rp20.png",
+  "50": "story_hero_country_rp50.png",
+  "75": "story_hero_country_rp75.png",
+  "100": "story_hero_country_rp100.png",
+  "200": "story_hero_country_rp200.png",
+  "500": "story_hero_country_rp500.png"
+ },
+ "satellite": {
+  "record": {
+   "id": "m3",
+   "file": "site/flood/tests/records/m3.json"
+  },
+  "report": "https://github.com/shlyakh/crc-lab/blob/main/docs/flood/reports/MZ3-chokwe-score.md",
+  "product": 2216,
+  "service": "Copernicus Emergency Management Service, activation EMSR857",
+  "product_url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR857/AOI01/DEL_PRODUCT/EMSR857_AOI01_DEL_PRODUCT_v1.zip",
+  "acquired": "2026-01-18T14:55:00",
+  "sensors": [
+   "COSMO-SkyMed Second Generation"
+  ],
+  "observed_km2": 601,
+  "share_of_box": 0.105,
+  "period": 10,
+  "scores": {
+   "bias": 1.429,
+   "csi": 0.657,
+   "false_alarm_ratio": 0.326,
+   "hit_rate": 0.963
+  },
+  "intervals": {
+   "bias": {
+    "low": 1.372,
+    "high": 1.492
+   },
+   "csi": {
+    "low": 0.628,
+    "high": 0.685
+   },
+   "false_alarm_ratio": {
+    "low": 0.298,
+    "high": 0.355
+   },
+   "hit_rate": {
+    "low": 0.954,
+    "high": 0.972
+   }
+  },
+  "terrain_fill": {
+   "csi": 0.589,
+   "interval": {
+    "low": 0.55,
+    "high": 0.626
+   }
+  },
+  "paired_csi_difference": {
+   "value": 0.068,
+   "interval": {
+    "low": 0.046,
+    "high": 0.093
+   }
+  },
+  "image": {
+   "file": "satellite_outcomes_2216.png",
+   "source": "docs/flood/figures/m3/m3_outcomes_2216.png",
+   "coordinates": [
+    [
+     32.846251358,
+     -24.363766667
+    ],
+    [
+     33.500418026,
+     -24.363766667
+    ],
+    [
+     33.500418026,
+     -24.8946
+    ],
+    [
+     32.846251358,
+     -24.8946
+    ]
+   ],
+   "legend": [
+    {
+     "index": 1,
+     "id": "hit",
+     "label": "Flooded on the map and seen flooded by the satellite",
+     "token": "--c3"
+    },
+    {
+     "index": 2,
+     "id": "miss",
+     "label": "Seen flooded by the satellite, dry on the map",
+     "token": "--obs"
+    },
+    {
+     "index": 3,
+     "id": "false_alarm",
+     "label": "Flooded on the map, seen dry by the satellite",
+     "token": "--c0"
+    }
+   ]
+  }
+ },
+ "story": {
+  "design": "docs/flood/work-items/mozambique-story-maps-design.md",
+  "events_summary": {
+   "count": 3,
+   "count_words": "three",
+   "first_year": 2000,
+   "shown": 1
+  },
+  "variant": "spurious_masked",
+  "clipped_to": "Mozambique (COD-AB ADM0): a pixel counts when its centre is inside, M2's rule",
+  "checks": {
+   "variant": "spurious_masked",
+   "tolerance": 1e-06,
+   "people_in_water": {
+    "10": {
+     "here": 913337.106,
+     "record": 913337.106
+    },
+    "20": {
+     "here": 1085810.824,
+     "record": 1085810.824
+    },
+    "50": {
+     "here": 1346731.394,
+     "record": 1346731.394
+    },
+    "75": {
+     "here": 1458422.827,
+     "record": 1458422.827
+    },
+    "100": {
+     "here": 1529361.045,
+     "record": 1529361.045
+    },
+    "200": {
+     "here": 1674757.257,
+     "record": 1674757.257
+    },
+    "500": {
+     "here": 1826250.16,
+     "record": 1826250.16
+    }
+   },
+   "cropland_ha_in_water": {
+    "here": 469923.304,
+    "record": 469923.304
+   },
+   "people_total": {
+    "here": 35744249.185,
+    "record": 35744249.404
+   },
+   "rice_screen_ha": {
+    "here": 374866.203,
+    "record_province_sum": 374866.203,
+    "note": "the record gives the screen by province only (province raster); here it is clipped to ADM0, so the two differ by the pixels in ADM0 but in no province"
+   }
+  },
+  "population": {
+   "file": "population_country.png",
+   "total": 35744249,
+   "record": 35744249,
+   "edges": [
+    1.0,
+    10.0,
+    50.0,
+    250.0,
+    1000.0
+   ],
+   "legend": {
+    "title": "People per km²",
+    "classes": [
+     {
+      "index": 1,
+      "label": "1 to 10",
+      "token": "--people-0"
+     },
+     {
+      "index": 2,
+      "label": "10 to 50",
+      "token": "--people-1"
+     },
+     {
+      "index": 3,
+      "label": "50 to 250",
+      "token": "--people-2"
+     },
+     {
+      "index": 4,
+      "label": "250 to 1,000",
+      "token": "--people-3"
+     },
+     {
+      "index": 5,
+      "label": "1,000 and over",
+      "token": "--people-4"
+     }
+    ]
+   }
+  },
+  "extent": {
+   "files": {
+    "10": "extent_country_rp10.png",
+    "20": "extent_country_rp20.png",
+    "50": "extent_country_rp50.png",
+    "75": "extent_country_rp75.png",
+    "100": "extent_country_rp100.png",
+    "200": "extent_country_rp200.png",
+    "500": "extent_country_rp500.png"
+   },
+   "token": "--c0",
+   "opacity": 0.35
+  },
+  "people": {
+   "by_period": {
+    "10": {
+     "total": 913337,
+     "record": 913337,
+     "shown": 886634,
+     "cells": 237,
+     "dropped": 26701,
+     "dropped_cells": 951,
+     "file": "people_in_flood_cells_rp10.geojson"
+    },
+    "20": {
+     "total": 1085811,
+     "record": 1085811,
+     "shown": 1057216,
+     "cells": 259,
+     "dropped": 28594,
+     "dropped_cells": 944,
+     "file": "people_in_flood_cells_rp20.geojson"
+    },
+    "50": {
+     "total": 1346731,
+     "record": 1346731,
+     "shown": 1317350,
+     "cells": 287,
+     "dropped": 29381,
+     "dropped_cells": 930,
+     "file": "people_in_flood_cells_rp50.geojson"
+    },
+    "75": {
+     "total": 1458423,
+     "record": 1458423,
+     "shown": 1428065,
+     "cells": 295,
+     "dropped": 30363,
+     "dropped_cells": 927,
+     "file": "people_in_flood_cells_rp75.geojson"
+    },
+    "100": {
+     "total": 1529361,
+     "record": 1529361,
+     "shown": 1498307,
+     "cells": 300,
+     "dropped": 31050,
+     "dropped_cells": 925,
+     "file": "people_in_flood_cells_rp100.geojson"
+    },
+    "200": {
+     "total": 1674757,
+     "record": 1674757,
+     "shown": 1643463,
+     "cells": 317,
+     "dropped": 31290,
+     "dropped_cells": 915,
+     "file": "people_in_flood_cells_rp200.geojson"
+    },
+    "500": {
+     "total": 1826250,
+     "record": 1826250,
+     "shown": 1795400,
+     "cells": 345,
+     "dropped": 30836,
+     "dropped_cells": 890,
+     "file": "people_in_flood_cells_rp500.geojson"
+    }
+   },
+   "min_people": 200.0,
+   "cell_km": 20,
+   "circle_factor": 0.11,
+   "min_radius_px": 3,
+   "colour": "--people-mark"
+  },
+  "provinces": {
+   "period": 100,
+   "variant": "spurious_masked",
+   "path": "tables.province_rp100.<province>.spurious_masked.total.people",
+   "ranked": [
+    {
+     "name": "Sofala",
+     "people": 525018,
+     "class": 4
+    },
+    {
+     "name": "Zambézia",
+     "people": 351354,
+     "class": 3
+    },
+    {
+     "name": "Tete",
+     "people": 212419,
+     "class": 2
+    },
+    {
+     "name": "Gaza",
+     "people": 192017,
+     "class": 2
+    },
+    {
+     "name": "Maputo",
+     "people": 55778,
+     "class": 1
+    },
+    {
+     "name": "Cidade de Maputo",
+     "people": 55576,
+     "class": 1
+    },
+    {
+     "name": "Nampula",
+     "people": 54874,
+     "class": 1
+    },
+    {
+     "name": "Inhambane",
+     "people": 27921,
+     "class": 1
+    },
+    {
+     "name": "Manica",
+     "people": 20411,
+     "class": 0
+    },
+    {
+     "name": "Cabo Delgado",
+     "people": 17832,
+     "class": 0
+    },
+    {
+     "name": "Niassa",
+     "people": 16162,
+     "class": 0
+    }
+   ],
+   "national": 1529361,
+   "national_path": "tables.national_by_period.100.spurious_masked.people",
+   "edges": [
+    0,
+    25000,
+    100000,
+    250000,
+    500000
+   ],
+   "tokens": [
+    "--people-0",
+    "--people-1",
+    "--people-2",
+    "--people-3",
+    "--people-4"
+   ],
+   "labels": [
+    "under 25,000",
+    "25,000 to 100,000",
+    "100,000 to 250,000",
+    "250,000 to 500,000",
+    "500,000 and over"
+   ],
+   "province_sum": 1529362,
+   "top": {
+    "count": 4,
+    "count_words": "four",
+    "names": [
+     "Sofala",
+     "Zambézia",
+     "Tete",
+     "Gaza"
+    ],
+    "people": 1280808,
+    "share": 0.837,
+    "words": "more than four in five"
+   },
+   "note": "Provinces add pixels by their own outlines, the national figure by the country's, so the provinces' sum differs a little from it (M2's check)."
+  },
+  "cropland": {
+   "period": 100,
+   "file": "crop_in_flood_cells_rp100.geojson",
+   "total_ha": 469923,
+   "record_ha": 469923,
+   "shown_ha": 462852,
+   "cells": 538,
+   "dropped_ha": 7072,
+   "dropped_cells": 769,
+   "min_ha": 40.0,
+   "square_factor": 0.36,
+   "colour": "--crop-mark"
+  },
+  "rice_screen": {
+   "total_ha": 374866,
+   "depth_m": 1.0,
+   "depth_status": "placeholder in M2: no sourced full-submergence depth",
+   "label": "cropland under 1 m or more of water",
+   "what": "M2's rice screen: WorldCover cropland in flooded land at least 1.0 m deep. WorldCover does not separate rice, so the screen flags cropland under deep water, not rice fields.",
+   "share_of_cropland_in_water": 0.798,
+   "check": {
+    "against": "FAO WaPOR rice crop mask, Chókwè Irrigation Scheme, first season 2025 (10 m)",
+    "source_url": "https://data.apps.fao.org/catalog/dataset/31968045-bada-4375-a475-a8eae9e0ba1a",
+    "facts": "src/flood_lab/facts/fao-wapor-rice-chokwe-2025.toml",
+    "read_on": "2026-12-16",
+    "scheme": "the study area of FAO's 2025 land-cover map of the scheme",
+    "scheme_km2": 539,
+    "fao_rice_ha": 12087,
+    "screen_ha": 13396,
+    "cropland_ha": 15477,
+    "share_of_fao_rice_flagged": 0.699,
+    "share_of_screen_on_fao_rice": 0.487,
+    "share_of_fao_rice_on_cropland": 0.784,
+    "how": "FAO's 10 m rice pixels and the screen's hectares on the same 90 m pixels inside the scheme; a pixel is screened when it is flooded at 100 years with 1.0 m or more of water and holds cropland"
+   },
+   "files": {
+    "country": "rice_screen_country_rp100.png",
+    "chokwe": "rice_screen_chokwe_rp100.png"
+   }
+  },
+  "hotspots": {
+   "rule": "The 20 km squares ranked by people in flooded land once in 100 years, largest first; a square is taken when no square already taken lies in the same province (the province holding most of its people in flooded land), until 3 are taken. The lab has no river-basin layer, so the province stands in for the design's one per river basin. Each place is named by the district and province (COD-AB) that hold most of its people in flooded land.",
+   "parameters": {
+    "period": 100,
+    "count": 3,
+    "cell_km": 20,
+    "one_per": "province",
+    "window_margin_cells": 1
+   },
+   "places": [
+    {
+     "rank": 1,
+     "name": "Quelimane, Zambézia",
+     "district": "Quelimane",
+     "province": "Zambézia",
+     "people": 117650,
+     "cropland_ha": 5676,
+     "cell": {
+      "row": 40,
+      "col": 36,
+      "bounds": [
+       36.811251,
+       -17.9846,
+       36.994585,
+       -17.801267
+      ]
+     },
+     "window": [
+      36.627918,
+      -18.167933,
+      37.177918,
+      -17.617933
+     ],
+     "centre": [
+      36.9029,
+      -17.8929
+     ],
+     "image": "hotspot_1.png",
+     "frame": "hotspot_1_frame.png"
+    },
+    {
+     "rank": 2,
+     "name": "Marromeu, Sofala",
+     "district": "Marromeu",
+     "province": "Sofala",
+     "people": 106273,
+     "cropland_ha": 3447,
+     "cell": {
+      "row": 42,
+      "col": 31,
+      "bounds": [
+       35.894585,
+       -18.351267,
+       36.077918,
+       -18.167933
+      ]
+     },
+     "window": [
+      35.711251,
+      -18.5346,
+      36.261251,
+      -17.9846
+     ],
+     "centre": [
+      35.9863,
+      -18.2596
+     ],
+     "image": "hotspot_2.png",
+     "frame": "hotspot_2_frame.png"
+    },
+    {
+     "rank": 3,
+     "name": "Mutarara, Tete",
+     "district": "Mutarara",
+     "province": "Tete",
+     "people": 77168,
+     "cropland_ha": 21456,
+     "cell": {
+      "row": 38,
+      "col": 27,
+      "bounds": [
+       35.161251,
+       -17.617933,
+       35.344585,
+       -17.4346
+      ]
+     },
+     "window": [
+      34.977918,
+      -17.801267,
+      35.527918,
+      -17.251267
+     ],
+     "centre": [
+      35.2529,
+      -17.5263
+     ],
+     "image": "hotspot_3.png",
+     "frame": "hotspot_3_frame.png"
+    }
+   ],
+   "legend": {
+    "depth": [
+     {
+      "index": 1,
+      "label": "under 1 m",
+      "token": "--c1"
+     },
+     {
+      "index": 2,
+      "label": "1 to 3 m",
+      "token": "--c2"
+     },
+     {
+      "index": 3,
+      "label": "3 to 10 m",
+      "token": "--c3"
+     },
+     {
+      "index": 4,
+      "label": "over 10 m",
+      "token": "--c4"
+     }
+    ],
+    "people": [
+     {
+      "index": 5,
+      "label": "1 to 10",
+      "token": "--people-0"
+     },
+     {
+      "index": 6,
+      "label": "10 to 50",
+      "token": "--people-1"
+     },
+     {
+      "index": 7,
+      "label": "50 to 250",
+      "token": "--people-2"
+     },
+     {
+      "index": 8,
+      "label": "250 to 1,000",
+      "token": "--people-3"
+     },
+     {
+      "index": 9,
+      "label": "1,000 and over",
+      "token": "--people-4"
+     }
+    ],
+    "water": {
+     "index": 10,
+     "token": "--mute"
+    }
+   },
+   "chokwe": {
+    "name": "Chókwè and Guijá",
+    "why": "the place with the satellite check",
+    "bounds": [
+     32.5,
+     -25.0,
+     33.5,
+     -24.0
+    ],
+    "people": 141702,
+    "cropland_ha": 55203,
+    "image": "hotspot_chokwe.png"
+   }
+  },
+  "events": [
+   {
+    "id": "2000",
+    "year": 2000,
+    "month": "February",
+    "state": "in_preparation",
+    "note": "outline in preparation (stage M6)"
+   },
+   {
+    "id": "2013",
+    "year": 2013,
+    "month": "January",
+    "state": "in_preparation",
+    "note": "outline in preparation (stage M6)"
+   },
+   {
+    "id": "2026",
+    "year": 2026,
+    "month": "January",
+    "state": "shown",
+    "date": "2026-01-18",
+    "sensors": [
+     "COSMO-SkyMed Second Generation"
+    ],
+    "source": "Copernicus Emergency Management Service, activation EMSR857, product 2216",
+    "product_url": "https://rapidmapping.emergency.copernicus.eu/backend/EMSR857/AOI01/DEL_PRODUCT/EMSR857_AOI01_DEL_PRODUCT_v1.zip",
+    "observed_km2": 601,
+    "share_of_box": 0.105,
+    "days_from_peak": null,
+    "image": "observed_2026.png",
+    "coverage": "coverage_2026.geojson",
+    "scored": true
+   }
+  ]
+ },
+ "social": {
+  "map": {
+   "file": "social_map.png",
+   "size": [
+    1200,
+    630
+   ],
+   "background": "--page"
+  },
+  "story": {
+   "file": "social_story.png",
+   "size": [
+    1200,
+    630
+   ],
+   "background": "--hero-bg"
+  }
+ },
+ "parameters": {
+  "cell_pixels": 11,
+  "chokwe_box": [
+   32.5,
+   -25.0,
+   33.5,
+   -24.0
+  ],
+  "class_edges_m": [
+   1.0,
+   3.0,
+   10.0
+  ],
+  "water_share": 0.5,
+  "simplify_deg": 0.005,
+  "decimals": 4
+ },
+ "provinces": {
+  "vertices": 8545,
+  "names": [
+   "Cabo Delgado",
+   "Cidade de Maputo",
+   "Gaza",
+   "Inhambane",
+   "Manica",
+   "Maputo",
+   "Nampula",
+   "Niassa",
+   "Sofala",
+   "Tete",
+   "Zambézia"
+  ]
+ },
+ "reference": {
+  "name": "wet_cells_1km_rp100",
+  "value": 122394,
+  "how": "non-transparent cells of country_rp100.png, one row per grid row (row_repeats)"
+ },
+ "bytes": {
+  "chokwe_rp10.png": 76532,
+  "chokwe_rp100.png": 80469,
+  "chokwe_rp20.png": 79154,
+  "chokwe_rp200.png": 79486,
+  "chokwe_rp50.png": 80506,
+  "chokwe_rp500.png": 78508,
+  "chokwe_rp75.png": 80686,
+  "chokwe_water.png": 16962,
+  "country_frame_rp10.png": 59934,
+  "country_frame_rp100.png": 60976,
+  "country_frame_rp20.png": 60244,
+  "country_frame_rp200.png": 61355,
+  "country_frame_rp50.png": 60554,
+  "country_frame_rp500.png": 61865,
+  "country_frame_rp75.png": 60763,
+  "country_frame_water.png": 8647,
+  "country_rp10.png": 61395,
+  "country_rp100.png": 62489,
+  "country_rp20.png": 61736,
+  "country_rp200.png": 62859,
+  "country_rp50.png": 62076,
+  "country_rp500.png": 63370,
+  "country_rp75.png": 62283,
+  "country_water.png": 8760,
+  "coverage_2026.geojson": 1886,
+  "crop_in_flood_cells_rp100.geojson": 63399,
+  "extent_country_rp10.png": 38073,
+  "extent_country_rp100.png": 38098,
+  "extent_country_rp20.png": 38022,
+  "extent_country_rp200.png": 38117,
+  "extent_country_rp50.png": 38009,
+  "extent_country_rp500.png": 38170,
+  "extent_country_rp75.png": 38043,
+  "hotspot_1.png": 60255,
+  "hotspot_1_frame.png": 62177,
+  "hotspot_2.png": 87714,
+  "hotspot_2_frame.png": 62186,
+  "hotspot_3.png": 45721,
+  "hotspot_3_frame.png": 62091,
+  "hotspot_chokwe.png": 105485,
+  "layers.json": 39804,
+  "observed_2026.png": 155746,
+  "people_in_flood_cells_rp10.geojson": 29066,
+  "people_in_flood_cells_rp100.geojson": 36803,
+  "people_in_flood_cells_rp20.geojson": 31766,
+  "people_in_flood_cells_rp200.geojson": 38886,
+  "people_in_flood_cells_rp50.geojson": 35205,
+  "people_in_flood_cells_rp500.geojson": 42313,
+  "people_in_flood_cells_rp75.geojson": 36188,
+  "population_country.png": 146715,
+  "provinces.geojson": 163572,
+  "rice_screen_chokwe_rp100.png": 70597,
+  "rice_screen_country_rp100.png": 24111,
+  "satellite_outcomes_2216.png": 20393,
+  "social_map.png": 39660,
+  "social_story.png": 23375,
+  "story_hero_country_rp10.png": 66125,
+  "story_hero_country_rp100.png": 67632,
+  "story_hero_country_rp20.png": 66624,
+  "story_hero_country_rp200.png": 67966,
+  "story_hero_country_rp50.png": 67192,
+  "story_hero_country_rp500.png": 68480,
+  "story_hero_country_rp75.png": 67439
+ },
+ "seconds": 66.8
+}
